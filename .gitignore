@@ -1,0 +1,4 @@
+build/
+threat_alerts.json
+.DS_Store
+*.o
